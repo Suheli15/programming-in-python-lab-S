@@ -1,0 +1,51 @@
+record_id,item,bazaar,price,unit,category,date
+R001,Rice (Miniket),Karwan Bazar,72,kg,Grain,2026-10-08
+R002,Rice (Miniket),Neighbourhood Shop,78,kg,Grain,2026-10-08
+R003,Onion (Local),Karwan Bazar,80,kg,Vegetable,2026-10-08
+R004,Onion (Local),Neighbourhood Shop,82,kg,Vegetable,2026-10-08
+R005,Potato,Karwan Bazar,32,kg,Vegetable,2026-10-08
+R006,Potato,Neighbourhood Shop,34,kg,Vegetable,2026-10-08
+R007,Soybean Oil (Bottled),Karwan Bazar,184,litre,Oil,2026-10-08
+R008,Soybean Oil (Bottled),Neighbourhood Shop,186,litre,Oil,2026-10-08
+R009,Egg (Farm),Karwan Bazar,162,dozen,Protein,2026-10-08
+R010,Egg (Farm),Neighbourhood Shop,166,dozen,Protein,2026-10-08
+R011,Rice (Miniket),Karwan Bazar,72,kg,Grain,2026-10-15
+R012,Rice (Miniket),Mohammadpur Krishi Market,74,kg,Grain,2026-10-15
+R013,Rice (Miniket),Mirpur 1 Kacha Bazar,76,kg,Grain,2026-10-15
+R014,Rice (Miniket),Neighbourhood Shop,78,kg,Grain,2026-10-15
+R015,Rice (Miniket),Supershop,80,kg,Grain,2026-10-15
+R016,Rice (Coarse),Karwan Bazar,54,kg,Grain,2026-10-15
+R017,Rice (Coarse),Mohammadpur Krishi Market,55,kg,Grain,2026-10-15
+R018,Rice (Coarse),Mirpur 1 Kacha Bazar,56,kg,Grain,2026-10-15
+R019,Rice (Coarse),Neighbourhood Shop,58,kg,Grain,2026-10-15
+R020,Rice (Coarse),Supershop,60,kg,Grain,2026-10-15
+R021,Red Lentil (Masoor),Karwan Bazar,108,kg,Protein,2026-10-15
+R022,Red Lentil (Masoor),Mohammadpur Krishi Market,105,kg,Protein,2026-10-15
+R023,Red Lentil (Masoor),Mirpur 1 Kacha Bazar,110,kg,Protein,2026-10-15
+R024,Red Lentil (Masoor),Neighbourhood Shop,112,kg,Protein,2026-10-15
+R025,Red Lentil (Masoor),Supershop,120,kg,Protein,2026-10-15
+R026,Onion (Local),Karwan Bazar,85,kg,Vegetable,2026-10-15
+R027,Onion (Local),Mohammadpur Krishi Market,88,kg,Vegetable,2026-10-15
+R028,Onion (Local),Mirpur 1 Kacha Bazar,92,kg,Vegetable,2026-10-15
+R029,Onion (Local),Neighbourhood Shop,100,kg,Vegetable,2026-10-15
+R030,Onion (Local),Supershop,110,kg,Vegetable,2026-10-15
+R031,Potato,Karwan Bazar,28,kg,Vegetable,2026-10-15
+R032,Potato,Mohammadpur Krishi Market,27,kg,Vegetable,2026-10-15
+R033,Potato,Mirpur 1 Kacha Bazar,30,kg,Vegetable,2026-10-15
+R034,Potato,Neighbourhood Shop,32,kg,Vegetable,2026-10-15
+R035,Potato,Supershop,33,kg,Vegetable,2026-10-15
+R036,Soybean Oil (Bottled),Karwan Bazar,185,litre,Oil,2026-10-15
+R037,Soybean Oil (Bottled),Mohammadpur Krishi Market,186,litre,Oil,2026-10-15
+R038,Soybean Oil (Bottled),Mirpur 1 Kacha Bazar,187,litre,Oil,2026-10-15
+R039,Soybean Oil (Bottled),Neighbourhood Shop,187,litre,Oil,2026-10-15
+R040,Soybean Oil (Bottled),Supershop,180,litre,Oil,2026-10-15
+R041,Egg (Farm),Karwan Bazar,140,dozen,Protein,2026-10-15
+R042,Egg (Farm),Mohammadpur Krishi Market,142,dozen,Protein,2026-10-15
+R043,Egg (Farm),Mirpur 1 Kacha Bazar,138,dozen,Protein,2026-10-15
+R044,Egg (Farm),Neighbourhood Shop,150,dozen,Protein,2026-10-15
+R045,Egg (Farm),Supershop,155,dozen,Protein,2026-10-15
+R046,Sugar,Karwan Bazar,120,kg,Other,2026-10-15
+R047,Sugar,Mohammadpur Krishi Market,122,kg,Other,2026-10-15
+R048,Sugar,Mirpur 1 Kacha Bazar,118,kg,Other,2026-10-15
+R049,Sugar,Neighbourhood Shop,125,kg,Other,2026-10-15
+R050,Sugar,Supershop,115,kg,Other,2026-10-15
